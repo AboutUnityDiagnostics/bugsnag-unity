@@ -46,3 +46,14 @@ and release `bugsnag-unity`, see our
 The Bugsnag Unity notifier is free software released under the MIT License.
 See [LICENSE.txt](https://github.com/bugsnag/bugsnag-unity/blob/master/LICENSE.txt)
 for details.
+
+
+## Fork 版本更新记录
+
+### 2026-12-24
+
+- 更新前 [`3551e2d471daaaf44c75c4907e2fa09883cba6a2`](https://github.com/bugsnag/bugsnag-unity/commit/3551e2d471daaaf44c75c4907e2fa09883cba6a2)
+- 验证节点 [`5170b9be843bc4ec476c22ecca8e9cffd50ba409`](https://github.com/bugsnag/bugsnag-unity/commit/5170b9be843bc4ec476c22ecca8e9cffd50ba409)
+- 上游 `next` [`e706153694b4e25c71b698f2e0f240c4eaf83fb9`](https://github.com/bugsnag/bugsnag-unity/commit/e706153694b4e25c71b698f2e0f240c4eaf83fb9)
+
+阶段验证采用 `v8.9.1`。该标签与 next 的 Windows 运行时代码均使用 Unity 2022.3 程序集编译通过。Android、iOS 原生运行及上报未测试。另保留 master 发布线，v8.9.2 与 next 已分叉。
